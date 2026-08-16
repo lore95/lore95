@@ -1,5 +1,5 @@
 # Hey, I'm Lorenzo 👋
-
+![Description](image.jpg)
 I'm a biomechanics and sport technology engineer from Italy. I build measurement systems that help athletes perform better and recover from injuries, things like: force plates, IMU tools, radar-based monitors, and the software to make sense of it all.
 
 I recently finished my MSc in Sport Technology at KTH in Stockholm and did a research stint at the University of Minnesota. Before that, I spent 2+ years at Microgate building software for gait analysis systems (OptoGait, OptoJump) and IMU sensors. Currently working at the IBMS biomechanics lab in Offenburg, Germany.
