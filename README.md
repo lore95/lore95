@@ -11,6 +11,17 @@ When I'm not in the lab, I'm probably playing basketball — 20+ years competiti
 ---
 
 ## What I build
+### 🦺 Cable Perturbation System for Treadmill Gait — `BumpemServer` / `BumpemUI`
+
+At the IBMS lab in Offenburg I'm rebuilding the software and electronics of a Bump'em system, a cable-driven perturbation device based on the Stanford design. Four motorized cable towers around a GRAIL treadmill pull a waist harness to push walking subjects off balance in a controlled direction. The previous setup was an Arduino sketch driven by MATLAB scripts. I replaced it with new Teensy 4.1 firmware, a documented serial protocol, a Python server and a web UI that lets anyone in the lab run tests without an IDE.
+
+- **Firmware:** 100 Hz closed-loop force control (PD + feedforward) per tower, Maxon BLDC motors through ESCON drivers via an MCP4728 DAC, force limits, fault detection and emergency stop on the board
+- **Server:** FastAPI + WebSocket, perturbations by angle and amplitude (direction mapped onto the cables), saved board settings, full-rate CSV recording, and a simulator so everything runs without hardware
+- **Vicon integration:** live ground reaction forces from the treadmill's force plates over the Vicon DataStream SDK, recorded in sync with the cable forces
+- **Lab deployment:** offline Windows install and one-click update packages for the locked-down lab PCs
+- **Hardware:** carrier PCB in KiCad for the Teensy, DAC and load-cell inputs
+
+Tech: Teensy 4.1 (C++), Python (FastAPI, multiprocessing, pytest), JavaScript, Vicon DataStream SDK, Maxon ESCON, KiCad
 
 ### 🏋️ Portable Force Plates — `WiiBoardForcePlating` / `DataFusion`
 
