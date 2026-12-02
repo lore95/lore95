@@ -117,5 +117,5 @@ Real-time driver in C with ROS for a Doosan M1013 cobot on RT Ubuntu. Records us
 
 ## Get in touch
 
-📧 lorluc@kth.se / lorlucchi@outlook.com
-🔗 [LinkedIn]([(https://www.linkedin.com/in/lorenzo-lucchini-b3a08a18a/)])
+📧 [lorlucchi@outlook.com](mailto:lorlucchi@outlook.com)
+🔗 [LinkedIn](https://www.linkedin.com/in/lorenzo-lucchini-b3a08a18a/)
